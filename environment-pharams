@@ -1,0 +1,25 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('First Stage - Print') {
+            steps {
+                echo 'Hello! how are you??'
+            }
+        }
+
+        stage('Second Stage - Logic') {
+            steps {
+                script {
+                    def result = 2+2
+                }
+            }
+        }
+
+        stage('Third Stage - Final Print') {
+            steps {
+                echo 'The end!'
+            }
+        }
+    }
+}
