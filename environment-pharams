@@ -1,10 +1,14 @@
 pipeline {
     agent any
 
+    environment{
+        APP_ENV="staging"
+    }
     stages {
         stage('First Stage - Print') {
             steps {
                 echo 'Hello! how are you??'
+                echo "${APP_ENV}"
             }
         }
 
